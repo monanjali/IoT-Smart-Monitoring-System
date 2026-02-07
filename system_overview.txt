@@ -1,0 +1,5 @@
+System Overview
+
+The Smart Monitoring System is designed to help farmers monitor field conditions in real time using IoT technology. By continuously tracking important parameters such as soil moisture and temperature, the system reduces manual effort and improves decision-making.
+
+Automated alerts ensure that irrigation is performed only when necessary, helping conserve water and improve crop productivity. The system is scalable and can be extended to support additional sensors or advanced analytics in the future.

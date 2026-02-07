@@ -1,0 +1,9 @@
+{
+    "description": "This is a sample data output received from the agriculture monitoring device and stored in the cloud.",
+    "device_id": "AGRI_ESP32_01",
+    "timestamp": "2026-02-07T10:30:00Z",
+    "soil_moisture": "28% (Low moisture detected)",
+    "temperature": "34\u00b0C",
+    "humidity": "60%",
+    "irrigation_status": "ALERT ON - Irrigation required"
+}

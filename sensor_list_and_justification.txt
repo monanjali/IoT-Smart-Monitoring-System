@@ -1,0 +1,13 @@
+Sensor List and Justification (Agriculture Monitoring)
+
+1. Soil Moisture Sensor (Capacitive Type)
+   This sensor is used to measure the moisture content present in the soil. It plays a very important role in deciding when irrigation is required. A capacitive soil moisture sensor is preferred because it is more durable, less prone to corrosion, and provides more stable readings compared to resistive sensors.
+
+2. Temperature Sensor (DHT22)
+   The temperature sensor helps in monitoring the surrounding environmental temperature. Temperature directly affects plant growth and crop yield. Sudden increases in temperature can cause plant stress, so continuous monitoring is essential.
+
+3. Humidity Sensor (DHT22)
+   Humidity data is useful to understand the moisture level in the air around the crops. High or low humidity can lead to plant diseases or poor growth, making this sensor valuable for preventive action.
+
+4. Water Level Sensor
+   This sensor is used to monitor the availability of water in the storage tank or irrigation source. It helps prevent situations such as dry running of pumps and ensures sufficient water supply for irrigation.

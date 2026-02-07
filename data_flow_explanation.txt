@@ -1,0 +1,9 @@
+Data Flow Explanation
+
+The system begins with sensors placed in the agricultural field that continuously collect data such as soil moisture, temperature, and humidity. These sensor readings are sent directly to the gateway device, typically an ESP32 or Raspberry Pi.
+
+The gateway acts as the edge device where initial data processing takes place. Basic checks and threshold comparisons are performed at this level to reduce unnecessary data transmission.
+
+Once processed, the data is sent to the cloud platform using internet communication protocols such as MQTT or HTTP over Wi-Fi. The cloud platform stores the data securely in a database and performs further analysis.
+
+If the sensor values cross predefined threshold levels, the cloud triggers alerts such as irrigation notifications. Finally, all the real-time and historical data is displayed on a user-friendly dashboard that can be accessed through a web or mobile application.
